@@ -1,5 +1,5 @@
 # Document Management System (Frontend)
-
+# This project is forked from a private repositories: https://github.com/Manifest-cnpmnc/DM_FE and https://github.com/Manifest-cnpmnc/DM_BE
 A modern document management system for internal use, built with React, TypeScript, and Vite.
 
 ## Overview
