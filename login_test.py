@@ -2,7 +2,7 @@ import urllib.request
 import urllib.error
 import json
 
-url = 'https://api-ltnc.thaily.id.vn/api/auth/login'
+url = 'https://dms-be-x69b.onrender.com/api/auth/login'
 data = json.dumps({'email': 'test@example.com', 'password': 'test1234'}).encode('utf-8')
 req = urllib.request.Request(url, data=data, headers={'Content-Type': 'application/json'})
 try:
